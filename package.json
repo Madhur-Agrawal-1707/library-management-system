@@ -1,0 +1,26 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "this is a librabry management API backend for the management of users and the books",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Madhur-Agrawal-1707/library-management-system.git"
+  },
+  "author": "madhur Agrawal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Madhur-Agrawal-1707/library-management-system/issues"
+  },
+  "homepage": "https://github.com/Madhur-Agrawal-1707/library-management-system#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
